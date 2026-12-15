@@ -14,7 +14,7 @@ require_once __DIR__ . '/../config/koneksi.php';
 <body>
 <header class="navbar">
   <div class="container">
-    <a class="logo" href="index.php">🌾 Beras Nusantara</a>
+    <a class="logo" href="index.php">Beras Nusantara</a>
     <button class="menu-toggle" type="button" aria-label="Buka menu">&#9776;</button>
     <nav>
       <a href="index.php">Home</a>

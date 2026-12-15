@@ -16,15 +16,23 @@ $hasil = mysqli_query($conn, "SELECT * FROM beras ORDER BY created_at DESC LIMIT
 <br>
 
 <div class="grid">
-  <?php while ($b = mysqli_fetch_assoc($hasil)): ?>
+  <?php 
+  while ($b = mysqli_fetch_assoc($hasil)): 
+  ?>
 
     <div class="card">
 
-      <?php if ($b['gambar']): ?>
+      <?php 
+      if ($b['gambar']): 
+      ?>
         <img src="assets/img/<?= e($b['gambar']) ?>" alt="<?= e($b['nama']) ?>">
-      <?php else: ?>
+      <?php 
+    else: 
+    ?>
         <div class="noimg">Tanpa gambar</div>
-      <?php endif; ?>
+      <?php 
+    endif; 
+    ?>
 
       <div class="card-body">
         <h3><?= e($b['nama']) ?></h3>
